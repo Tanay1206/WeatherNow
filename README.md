@@ -1,5 +1,9 @@
 # 🌤️ WeatherNow
 
+## 🔗 Live Demo 
+
+https://tanay1206.github.io/WeatherNow/
+
 A modern weather dashboard that provides real-time weather information, hourly forecasts, 5-day forecasts, air quality monitoring, weather tips, weather facts, favorite cities, and recent search tracking.
 
 ## 🚀 Features
