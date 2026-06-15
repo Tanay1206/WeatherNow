@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>WeatherNow</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+<link rel="manifest" href="site.webmanifest">
+</head>
+
+<body>
+
+<div class="hero">
+<h1>WeatherNow</h1>
+
+<p>
+Real-time weather insights,
+air quality monitoring,
+and smart forecasts.
+</p>
+
+</div>
+
+    <div class="container">
+
+        <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter City Name">
+    <button id="searchBtn">Search</button>
+    <button id="locationBtn">
+        <i class="fas fa-location-dot"></i>
+    </button>
+</div>
+
+        <div class="dashboard">
+
+    <div class="top-row">
+
+        <div id="weatherResult">
+
+            <div class="welcome-screen">
+
+                <i class="fas fa-cloud-sun welcome-icon"></i>
+
+                <h2>Welcome to WeatherNow</h2>
+
+                <p>
+                Search any city and get live weather,
+                5-day forecasts, air quality data,
+                and detailed weather insights.
+                </p>
+
+                <div class="welcome-features">
+
+                    <div>
+                        <i class="fas fa-temperature-high"></i>
+                        <p>Live Weather</p>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-calendar-days"></i>
+                        <p>Forecasts</p>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-wind"></i>
+                        <p>Air Quality</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="right-side" id="rightSide">
+
+            <div id="hourlyForecastContainer"></div>
+
+            <div class="info-row">
+
+                <div id="cityInfoContainer"></div>
+
+                <div id="aqiContainer"></div>
+
+            </div>
+
+            <div id="weatherTipContainer"></div>
+
+            <div id="weatherFactContainer"></div>
+
+        </div>
+
+    </div>
+
+    <div id="forecastContainer">
+        <h3>5 Day Forecast</h3>
+    </div>
+
+    <div class="bottom-row">
+
+        <div id="recentSearchesContainer">
+            <h3>Recent Searches</h3>
+        </div>
+
+        <div id="favoritesContainer">
+            <h3>⭐ Favorite Cities</h3>
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+    <footer>
+    Built with ❤️ by Tanay Singh
+</footer>
+
+</body>
+
+</html>
